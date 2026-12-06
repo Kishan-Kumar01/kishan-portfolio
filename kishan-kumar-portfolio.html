@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kishan Kumar's portfolio — Web Developer. Explore skills, projects, and contact information.">
+  <meta name="keywords" content="Kishan Kumar, Web Developer, HTML, CSS, JavaScript, Portfolio">
+  <meta name="author" content="Kishan Kumar">
+  <meta property="og:title" content="Kishan Kumar | Web Developer">
+  <meta property="og:description" content="Explore Kishan Kumar's web development portfolio, skills, and projects.">
+  <meta property="og:type" content="website">
+  <title>Kishan Kumar | Web Developer Portfolio</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+
+  <header>
+    <h1>Kishan Kumar</h1>
+    <p>Web Developer</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" aria-labelledby="home-heading">
+      <h2 id="home-heading">Hello, I'm Kishan Kumar</h2>
+      <p>I'm a Web Developer interested in creating accessible, useful, and easy-to-use websites.</p>
+      <p><a href="#projects">Explore my projects</a> | <a href="#contact">Contact me</a></p>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>I enjoy learning web technologies, solving problems, and building practical projects. I am continuously improving my frontend development skills.</p>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML5 and semantic markup</li>
+        <li>CSS3 and responsive design</li>
+        <li>JavaScript fundamentals</li>
+        <li>Web accessibility basics</li>
+        <li>Git and GitHub</li>
+      </ul>
+      <h3>Career Goal</h3>
+      <p>To contribute to real-world web projects, learn from experienced developers, and grow as a frontend developer.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <article>
+        <h3>Personal Portfolio Website</h3>
+        <p>A portfolio website presenting my background, skills, projects, and contact details.</p>
+        <p><strong>Technologies:</strong> HTML5</p>
+      </article>
+      <article>
+        <h3>Responsive Landing Page</h3>
+        <p>A landing-page concept focused on clear content structure and accessible navigation.</p>
+        <p><strong>Technologies:</strong> HTML5, CSS3</p>
+      </article>
+      <article>
+        <h3>Contact Form</h3>
+        <p>An accessible contact form using labels, fieldsets, and native HTML validation.</p>
+        <p><strong>Technologies:</strong> HTML5</p>
+      </article>
+      <p><em>Replace these sample project descriptions with links and details of your actual work before submitting.</em></p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>If you'd like to discuss an opportunity or project, feel free to email me.</p>
+      <address>
+        Kishan Kumar<br>
+        Web Developer<br>
+        <a href="mailto:kishan@example.com">kishan@example.com</a>
+      </address>
+
+      <h3>Send a Message</h3>
+      <form action="mailto:kishan@example.com" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Your details</legend>
+          <p>
+            <label for="name">Full name</label><br>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-required="true">
+          </p>
+          <p>
+            <label for="email">Email address</label><br>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-required="true">
+          </p>
+          <p>
+            <label for="subject">Subject</label><br>
+            <input type="text" id="subject" name="subject" required aria-required="true">
+          </p>
+          <p>
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" required aria-required="true"></textarea>
+          </p>
+          <button type="submit">Send Message</button>
+        </fieldset>
+      </form>
+      <p><small>Note: This sample form opens the visitor's email application. A hosted form service or backend is needed for direct website submissions.</small></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kishan Kumar. All rights reserved.</p>
+    <p><a href="#home">Back to top</a></p>
+  </footer>
+</body>
+</html>
